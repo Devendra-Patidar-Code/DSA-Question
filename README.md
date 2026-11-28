@@ -137,6 +137,7 @@
 | [0020-valid-parentheses](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0290-word-pattern) |
@@ -172,6 +173,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0225-implement-stack-using-queues) |
