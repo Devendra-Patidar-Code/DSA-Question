@@ -60,6 +60,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0202-happy-number) |
@@ -94,6 +95,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0012-integer-to-roman) |
+| [0141-linked-list-cycle](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0202-happy-number) |
@@ -164,6 +166,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0002-add-two-numbers) |
+| [0141-linked-list-cycle](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
@@ -266,6 +269,7 @@
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0202-happy-number) |
 ## Greedy
 |  |
