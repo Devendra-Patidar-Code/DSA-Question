@@ -71,6 +71,7 @@
 | [0567-permutation-in-string](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/1768-merge-strings-alternately) |
 ## Sorting
@@ -164,6 +165,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0002-add-two-numbers) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
+| [0876-middle-of-the-linked-list](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
