@@ -166,6 +166,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0876-middle-of-the-linked-list) |
@@ -173,6 +174,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0021-merge-two-sorted-lists) |
 | [0231-power-of-two](https://github.com/Devendra-Patidar-Code/DSA-Question/tree/master/0231-power-of-two) |
 ## Stack
 |  |
