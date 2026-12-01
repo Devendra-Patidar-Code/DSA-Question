@@ -26,7 +26,7 @@ class Solution {
                 list2 = list2.next;
             }
 
-            curr = curr.next;
+            curr = curr.next; 
         }
 
         if (list1 != null) {
